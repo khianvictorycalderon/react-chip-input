@@ -11,7 +11,7 @@ Like a `<select>` but inline.
 ---
 
 ## Prerequisites
-- NodeJS
+
 
 ---
 
