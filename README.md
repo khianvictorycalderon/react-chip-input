@@ -1,5 +1,5 @@
 # React Chip Input
-Like a `<select>` but inline
+Like a `<select>` but inline.
 
 ## Preview
 ![Preview](preview.png)
